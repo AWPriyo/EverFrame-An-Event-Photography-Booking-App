@@ -1,0 +1,1 @@
+Import manifest.json in Figma Desktop > Plugins > Development. Run to create a new page. 43 editable frames including variants and AI overlay. Dark settings is a visual variant, not a global theme switch. Prototype only; no authentication or backend. Portfolio images are placeholders. Monotype Corsiva fallback may be used. Existing pages are retained.

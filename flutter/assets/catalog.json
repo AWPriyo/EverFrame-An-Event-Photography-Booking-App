@@ -1,0 +1,129 @@
+{
+  "categories": {
+    "wedding": {
+      "name": "Wedding",
+      "imageAsset": "assets/images/wedding.jpg",
+      "active": true
+    },
+    "nikah": {
+      "name": "Nikah",
+      "imageAsset": "assets/images/nikah.jpg",
+      "active": true
+    },
+    "walima": {
+      "name": "Walima",
+      "imageAsset": "assets/images/walima.jpg",
+      "active": true
+    },
+    "engagement": {
+      "name": "Engagement",
+      "imageAsset": "assets/images/engagement.jpg",
+      "active": true
+    },
+    "anniversary": {
+      "name": "Anniversary",
+      "imageAsset": "assets/images/anniversary.jpg",
+      "active": true
+    },
+    "birthday": {
+      "name": "Birthday",
+      "imageAsset": "assets/images/birthday.jpg",
+      "active": true
+    },
+    "corporate": {
+      "name": "Corporate",
+      "imageAsset": "assets/images/corporate.jpg",
+      "active": true
+    },
+    "other_events": {
+      "name": "Other Events",
+      "imageAsset": "assets/images/other_events.jpg",
+      "active": true
+    }
+  },
+  "packages": {
+    "essential": {
+      "name": "Essential",
+      "price": 8000,
+      "currency": "BDT",
+      "coverageHours": 4,
+      "photographers": 1,
+      "cinematographers": 0,
+      "editedPhotos": 100,
+      "categoryIds": [
+        "wedding",
+        "nikah",
+        "walima",
+        "engagement",
+        "anniversary",
+        "birthday",
+        "corporate",
+        "other_events"
+      ],
+      "active": true,
+      "sample": true,
+      "paymentMethod": "COD"
+    },
+    "premium": {
+      "name": "Premium",
+      "price": 15000,
+      "currency": "BDT",
+      "coverageHours": 6,
+      "photographers": 2,
+      "cinematographers": 1,
+      "editedPhotos": 250,
+      "categoryIds": [
+        "wedding",
+        "nikah",
+        "walima",
+        "engagement",
+        "anniversary",
+        "birthday",
+        "corporate",
+        "other_events"
+      ],
+      "active": true,
+      "sample": true,
+      "paymentMethod": "COD"
+    },
+    "signature": {
+      "name": "Signature",
+      "price": 25000,
+      "currency": "BDT",
+      "coverageHours": 10,
+      "photographers": 3,
+      "cinematographers": 2,
+      "editedPhotos": 500,
+      "categoryIds": [
+        "wedding",
+        "nikah",
+        "walima",
+        "engagement",
+        "anniversary",
+        "birthday",
+        "corporate",
+        "other_events"
+      ],
+      "active": true,
+      "sample": true,
+      "paymentMethod": "COD"
+    }
+  },
+  "ai_knowledge": {
+    "booking": {
+      "question": "How do I book an event?",
+      "answer": "Select a package, submit an event booking request and wait for admin confirmation. Payment is Cash on Delivery."
+    },
+    "reliability": {
+      "question": "Which package is reliable?",
+      "answer": "Price alone does not establish reliability. Confirm availability, experience and portfolio with the administrator."
+    }
+  },
+  "offers": {
+    "wedding_special": {
+      "name": "Wedding Special",
+      "active": false,
+      "description": "Sample offer; administrator must activate and set terms."
+    }
+  }
+}

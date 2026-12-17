@@ -1,0 +1,15 @@
+{
+  "name": "EverFrame Event Photography V2 - 43 Screens",
+  "id": "everframe-photography-ui-43",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}
