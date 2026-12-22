@@ -487,7 +487,8 @@ The project successfully establishes the foundation for a modern photography man
 
 [![GitHub](https://img.shields.io/badge/GitHub-AWPriyo-181717?style=for-the-badge&logo=github)](https://github.com/AWPriyo)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-PriyoFolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)]([https://awpriyo.github.io/PriyoFolio/](https://priyofolio.vercel.app/#projects))
+[![Portfolio](https://img.shields.io/badge/Portfolio-PriyoFolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)]([https://awpriyo.github.io/PriyoFolio/(https://priyofolio.vercel.app/#projects))
+[![Portfolio](https://img.shields.io/badge/Portfolio-PriyoFolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)]([](https://priyofolio.vercel.app/#projects))
 
 </div>
 
