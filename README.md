@@ -479,6 +479,8 @@ The project successfully establishes the foundation for a modern photography man
 <div align="center">
 
 ### Abdul Wadud Priyo
+### Atik Shahriar Mahi
+### Proma Rani Saha
 
 **Computer Science and Engineering**  
 **East West University**
